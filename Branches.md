@@ -19,5 +19,7 @@ Then you have to select pull in the top bar under "Git" to get the most up-to-da
 ![](https://raw.githubusercontent.com/3xhitMEDT/wiki/main/phpstorm_pull.png)
 
 # At the end
-When the work is finished, a pull request must be created (in GitHub). The tags should always contain a scope (front/backend) and a type (bug/enchant).<br>
+When the work is finished, a pull request must be created (in GitHub).
+There your branche must be selected.
+The tags should always contain a scope (front/backend) and a type (bug/enchant).<br>
 The review should be directed to the informed person.
