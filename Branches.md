@@ -20,6 +20,16 @@ Then you have to select pull in the top bar under "Git" to get the most up-to-da
 
 # At the end
 When the work is finished, a pull request must be created (in GitHub).
+![](https://raw.githubusercontent.com/3xhitMEDT/wiki/main/github_pullrequest_create.png)
+
 There your branche must be selected.
-The tags should always contain a scope (front/backend) and a type (bug/enchant).<br>
+![](https://raw.githubusercontent.com/3xhitMEDT/wiki/main/github_pullrequest_branche.png)
+
+The labels should always contain a scope (front/backend) and a type (bug/enchant).<br>
+![](https://raw.githubusercontent.com/3xhitMEDT/wiki/main/github_pullrequest_labels.png)
+
 The review should be directed to the informed person.
+![](https://raw.githubusercontent.com/3xhitMEDT/wiki/main/github_pullrequest_reviewer.png)
+
+The assignee should be the "main character" of the branche.
+![](https://raw.githubusercontent.com/3xhitMEDT/wiki/main/github_pullrequest_reviewer.png)
