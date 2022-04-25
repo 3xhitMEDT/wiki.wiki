@@ -34,21 +34,21 @@ Example:
 Prefix: `txt_`<br>
 Example:
 ```html
-<input type='password' name='pwd_name'>
+<input type='password' name='txt_name'>
 ```
 
 ## Date fields
 Prefix: `date_`<br>
 Example:
 ```html
-<input type='password' name='pwd_name'>
+<input type='password' name='date_name'>
 ```
 
 ## Checkboxes
 Prefix: `cbox_`<br>
 Example:
 ```html
-<input type='password' name='pwd_name'>
+<input type='password' name='cbox_name'>
 ```
 
 ## Selects and select options
