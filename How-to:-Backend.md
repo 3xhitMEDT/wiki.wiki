@@ -22,3 +22,7 @@ If the function is called after the beginning of the HTML part (open Html tag), 
 
 ## Database
 A database connection is automatically created, which can be accessed from anywhere using the variable `$var_dbConnection`.
+If you want to use the variable in a function, the first line in the function must be `global $var_dbConnection;`.
+
+# Serve/Test
+To serve the PHP project, the command `php -S localhost:80` must be executed in the terminal in the root directory of the project.
